@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "buggy_tab_order": [
+    "name",
+    "date",
+    "gender_male",
+    "gender_female",
+    "id_card",
+    "phone",
+    "phone",
+    "cat_math",
+    "cat_eng",
+    "cat_phys",
+    "remark"
+  ],
+  "buggy_name_successor": "date",
+  "records": [
+    {
+      "id": "REG-2026-0001",
+      "output": "/home/zhangfeng/feedback/uidreczz28k4fmHn2OW/output/selfcheck/REG-2026-0001.pdf",
+      "audit_ok": true,
+      "checks": {
+        "tab_order": {
+          "ok": true,
+          "evidence": "order=['name', 'gender_male', 'gender_female', 'id_card', 'date', 'phone', 'phone', 'cat_math', 'cat_eng', 'cat_phys', 'remark']; name 后第一个字段='gender_male'（缺陷时为 'date'）"
+        },
+        "id_plain_text": {
+          "ok": true,
+          "evidence": "id_card /V='110101199003071234'（18 位，字符串）; 残留格式化JS=False; 页面科学计数法匹配=None; 全文含完整号码=True"
+        },
+        "checkbox_check": {
+          "ok": true,
+          "evidence": "勾选框总数=5; 当前选中=[{'name': 'gender_male', 'state': '/Yes', 'check_path': True, 'move_to': 1, 'line_to': 2}, {'name': 'cat_math', 'state': '/Yes', 'check_path': True, 'move_to': 1, 'line_to': 2}, {'name': 'cat_eng', 'state': '/Yes', 'check_path': True, 'move_to': 1, 'line_to': 2}]; 问题=无"
+        },
+        "persistence": {
+          "ok": true,
+          "evidence": "重开核对不一致=无; PDF 头尾合法=True; 页数=1"
+        },
+        "duplicate_names": {
+          "ok": true,
+          "evidence": "同名多实例字段={'phone': 2}; phone 实例数=2（缺陷时只填第一处）; 问题=无"
+        },
+        "text_in_bounds": {
+          "ok": true,
+          "evidence": "核对字段内文字 span=6 个; 越界=无"
+        }
+      }
+    },
+    {
+      "id": "REG-2026-0002",
+      "output": "/home/zhangfeng/feedback/uidreczz28k4fmHn2OW/output/selfcheck/REG-2026-0002.pdf",
+      "audit_ok": true,
+      "checks": {
+        "tab_order": {
+          "ok": true,
+          "evidence": "order=['name', 'gender_male', 'gender_female', 'id_card', 'date', 'phone', 'phone', 'cat_math', 'cat_eng', 'cat_phys', 'remark']; name 后第一个字段='gender_male'（缺陷时为 'date'）"
+        },
+        "id_plain_text": {
+          "ok": true,
+          "evidence": "id_card /V='31010419950623452X'（18 位，字符串）; 残留格式化JS=False; 页面科学计数法匹配=None; 全文含完整号码=True"
+        },
+        "checkbox_check": {
+          "ok": true,
+          "evidence": "勾选框总数=5; 当前选中=[{'name': 'gender_female', 'state': '/Yes', 'check_path': True, 'move_to': 1, 'line_to': 2}, {'name': 'cat_phys', 'state': '/Yes', 'check_path': True, 'move_to': 1, 'line_to': 2}]; 问题=无"
+        },
+        "persistence": {
+          "ok": true,
+          "evidence": "重开核对不一致=无; PDF 头尾合法=True; 页数=1"
+        },
+        "duplicate_names": {
+          "ok": true,
+          "evidence": "同名多实例字段={'phone': 2}; phone 实例数=2（缺陷时只填第一处）; 问题=无"
+        },
+        "text_in_bounds": {
+          "ok": true,
+          "evidence": "核对字段内文字 span=5 个; 越界=无"
+        }
+      }
+    }
+  ]
+}
